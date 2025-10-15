@@ -128,6 +128,9 @@ Systemd будет управлять процессом Gunicorn и обесп�
     ```bash
     sudo nano /etc/systemd/system/f152z.service
     ```
+добавьте новый опции
+Environment="SECRET_KEY=8b391a7a1ea3064ce7589fe025a428525f13f1e6d2662cf7"
+Environment="APP_SERVER_NAME=fz152.server.loc:8443"
 
 3.  **Запустите и включите автозапуск сервиса**:
 
